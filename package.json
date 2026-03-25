@@ -1,0 +1,16 @@
+{
+  "name": "pr-cucumber-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cucumber-js --require-module ts-node/register --require \"features/support/**/*.ts\" --require \"features/step-definitions/**/*.ts\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.0",
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
